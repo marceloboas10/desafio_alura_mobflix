@@ -1,16 +1,38 @@
-# mobflix
+# Mobflix 🎬
 
-A new Flutter project.
+App Flutter para **organizar vídeos do YouTube por categoria**, feito a partir de um desafio da Alura.
 
-## Getting Started
+## ✨ Funcionalidades
 
-This project is a starting point for a Flutter application.
+- Cadastro de vídeo pela URL do YouTube, com **pré-visualização** antes de salvar
+- Categorias com cores próprias: Entretenimento, Esportes, Games, Estudo, Tecnologia e Notícia
+- Player do YouTube dentro do app
+- Vídeos salvos localmente com SQLite
 
-A few resources to get you started if this is your first Flutter project:
+## 🛠️ Tecnologias
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Flutter · Dart · youtube_player_flutter · sqflite · path
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 📁 Estrutura
+
+```
+lib/app/
+├── data/        # banco local (sqflite) e categorias
+├── pages/       # home e cadastro
+├── components/  # lista de vídeos e de categorias
+├── widgets/     # banner, cabeçalho, vídeo e categoria
+└── theme/       # tema e cores
+```
+
+## ▶️ Como rodar
+
+```bash
+git clone https://github.com/marceloboas10/desafio_alura_mobflix.git
+cd desafio_alura_mobflix
+flutter pub get
+flutter run
+```
+
+## 👨‍💻 Autor
+
+**Marcelo Vilas Boas**, desenvolvedor Flutter · [LinkedIn](https://www.linkedin.com/in/marceloboas10)
